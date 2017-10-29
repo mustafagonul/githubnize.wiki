@@ -16,9 +16,12 @@
 ## Testing
 
 ## Environment
-* [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
+* [Docker Hub](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker-Hub)
 * [AWS](https://github.com/mustafagonul/Fall2017Swe573/wiki/AWS)
 * [Travis CI](https://github.com/mustafagonul/Fall2017Swe573/wiki/Travis-CI)
 * [Heroku](https://github.com/mustafagonul/Fall2017Swe573/wiki/Heroku)
 
 ## Documents
+* [Django](https://github.com/mustafagonul/Fall2017Swe573/wiki/Django)
+* [Git](https://github.com/mustafagonul/Fall2017Swe573/wiki/Git)
+* [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
