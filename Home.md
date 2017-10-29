@@ -1,4 +1,4 @@
-# Tweetnize = Twitter + Organize
+# Twitnize = Twitter + Organize
 
 A repository that will be used for SWE 573 Fall'17 Project.
 
