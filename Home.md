@@ -1,3 +1,7 @@
+# Tweetnize = Twitter + Organize
+
+A repository that will be used for SWE 573 Fall'17 Project.
+
 ## Initial
 * [Home](https://github.com/mustafagonul/Fall2017Swe573/wiki)
 * [Description](https://github.com/mustafagonul/Fall2017Swe573/wiki/Description)
