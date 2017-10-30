@@ -27,4 +27,5 @@
 * [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
 
 ## Notes
+* [Notes](https://github.com/mustafagonul/Fall2017Swe573/wiki/Notes)
 * [TODO](https://github.com/mustafagonul/Fall2017Swe573/wiki/TODO)
