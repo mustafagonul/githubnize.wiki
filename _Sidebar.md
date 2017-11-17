@@ -22,8 +22,9 @@
 * [Heroku](https://github.com/mustafagonul/Fall2017Swe573/wiki/Heroku)
 
 ## Documents
-* [Django](https://github.com/mustafagonul/Fall2017Swe573/wiki/Django)
 * [Git](https://github.com/mustafagonul/Fall2017Swe573/wiki/Git)
+* Node.js
+* React
 * [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
 
 ## Notes
