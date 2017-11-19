@@ -23,8 +23,8 @@
 
 ## Documents
 * [Git](https://github.com/mustafagonul/Fall2017Swe573/wiki/Git)
-* Node.js
-* React
+* [Node.js](https://github.com/mustafagonul/Fall2017Swe573/wiki/Node.js)
+* [React](https://github.com/mustafagonul/Fall2017Swe573/wiki/React)
 * [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
 
 ## Notes
