@@ -26,6 +26,11 @@ A repository that will be used for SWE 573 Fall'17 Project.
 * [Heroku](https://github.com/mustafagonul/Fall2017Swe573/wiki/Heroku)
 
 ## Documents
-* [Django](https://github.com/mustafagonul/Fall2017Swe573/wiki/Django)
 * [Git](https://github.com/mustafagonul/Fall2017Swe573/wiki/Git)
+* [Node.js](https://github.com/mustafagonul/Fall2017Swe573/wiki/Node.js)
+* [React](https://github.com/mustafagonul/Fall2017Swe573/wiki/React)
 * [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
+
+## Notes
+* [Notes](https://github.com/mustafagonul/Fall2017Swe573/wiki/Notes)
+* [TODO](https://github.com/mustafagonul/Fall2017Swe573/wiki/TODO)
