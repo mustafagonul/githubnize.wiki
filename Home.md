@@ -35,4 +35,4 @@ A repository that will be used for SWE 573 Fall'17 Project.
 
 ## Notes
 - [Notes](https://github.com/mustafagonul/Fall2017Swe573/wiki/Notes)
-- [TODO](https://github.com/mustafagonul/Fall2017Swe573/wiki/TODO)017Swe573/wiki/TODO)
+- [TODO](https://github.com/mustafagonul/Fall2017Swe573/wiki/TODO)
