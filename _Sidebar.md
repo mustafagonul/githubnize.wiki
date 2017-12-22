@@ -27,6 +27,7 @@
 - [Git](https://github.com/mustafagonul/Fall2017Swe573/wiki/Git)
 - [Node.js](https://github.com/mustafagonul/Fall2017Swe573/wiki/Node.js)
 - [React](https://github.com/mustafagonul/Fall2017Swe573/wiki/React)
+- [Redux](https://github.com/mustafagonul/Fall2017Swe573/wiki/Redux)
 - [Docker](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker)
 
 ## Notes
