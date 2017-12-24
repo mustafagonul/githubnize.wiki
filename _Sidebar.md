@@ -18,6 +18,7 @@
 ## Testing
 
 ## Environment
+- [Auto Deployment](https://github.com/mustafagonul/Fall2017Swe573/wiki/Auto-Deployment)
 - [Docker Hub](https://github.com/mustafagonul/Fall2017Swe573/wiki/Docker-Hub)
 - [AWS](https://github.com/mustafagonul/Fall2017Swe573/wiki/AWS)
 - [Travis CI](https://github.com/mustafagonul/Fall2017Swe573/wiki/Travis-CI)
