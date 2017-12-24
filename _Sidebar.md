@@ -9,6 +9,8 @@
 - [Labels](https://github.com/mustafagonul/Fall2017Swe573/wiki/Labels)
 
 ## Design
+- [API Endpoints](https://github.com/mustafagonul/Fall2017Swe573/wiki/API-Endpoints)
+- [GitHub Endpoint](https://github.com/mustafagonul/Fall2017Swe573/wiki/GitHub-Endpoints)
 
 ## Development
 - [Branches](https://github.com/mustafagonul/Fall2017Swe573/wiki/Branches)
