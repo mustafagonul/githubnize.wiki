@@ -10,12 +10,14 @@
 
 # Authenticate Endpoint
 
+Endpoint consumes _GithubnizeUser_ Schema
+
 **POST /auth/callback**
 - The endpoint is called by GitHub authentication service
 
 # Tag Endpoint
 
-Endpoint consumes _GithubnizeTagSchema_ and _GithubnizeRepoSchema_
+Endpoint consumes _GithubnizeTag_ Schema and _GithubnizeRepo_ Schema
 
 **GET /tag**
 - Lists all user tags
@@ -40,7 +42,7 @@ Endpoint consumes _GithubnizeTagSchema_ and _GithubnizeRepoSchema_
 
 # Repo Endpoint
 
-Endpoint consumes _GithubnizeTagSchema_ and _GithubnizeRepoSchema_
+Endpoint consumes _GithubnizeTag_ Schema and _GithubnizeRepo_ Schema
 
 **GET /repo/:repoId**
 - Lists all tags assigned to the repository with the given id
