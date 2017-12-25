@@ -37,7 +37,7 @@ Endpoint consumes _GithubnizeTag_ Schema and _GithubnizeRepo_ Schema
 **DELETE /tag/:tagId**
 - Deletes the tag with the given id
 
-**DELETE /tag/:tagId/:repoId
+**DELETE /tag/:tagId/:repoId**
 - Removes the repository with the given id from the tag with given id
 
 # Repo Endpoint
